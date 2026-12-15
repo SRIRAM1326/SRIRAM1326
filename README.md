@@ -64,18 +64,13 @@ I design and build **low-latency backend systems**, **automated trading infrastr
 ### Activity & Metrics
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=SRIRAM1326&show_icons=true&bg_color=1c1c1e&title_color=f5f5f7&text_color=98989d&icon_color=0a84ff&border_color=2c2c2e&border_radius=16" alt="GitHub Stats" />
-  <img width="49%" src="https://streak-stats.demolab.com?user=SRIRAM1326&background=1c1c1e&border=2c2c2e&stroke=2c2c2e&ring=0a84ff&fire=64d2ff&currStreakNum=f5f5f7&sideNums=f5f5f7&currStreakLabel=0a84ff&sideLabels=98989d&dates=636366&border_radius=16" alt="GitHub Streak" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=SRIRAM1326&show_icons=true&include_all_commits=true&count_private=true&hide_rank=true&hide=prs,issues,contribs&bg_color=1c1c1e&title_color=f5f5f7&text_color=98989d&icon_color=0a84ff&border_color=2c2c2e&border_radius=16" alt="GitHub Stats" />
+  <img width="49%" src="https://streak-stats.demolab.com?user=SRIRAM1326&background=1c1c1e&border=2c2c2e&stroke=2c2c2e&ring=0a84ff&fire=64d2ff&currStreakNum=f5f5f7&sideNums=f5f5f7&currStreakLabel=0a84ff&sideLabels=98989d&dates=98989d&border_radius=16" alt="GitHub Streak" />
 </p>
 
 <p align="center">
-  <img width="52%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SRIRAM1326&layout=compact&langs_count=8&card_width=495&bg_color=1c1c1e&title_color=f5f5f7&text_color=98989d&border_color=2c2c2e&border_radius=16" alt="Top Languages" />
+  <img width="52%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SRIRAM1326&layout=compact&langs_count=6&card_width=495&hide=html,css,mako,procfile,dockerfile&bg_color=1c1c1e&title_color=f5f5f7&text_color=98989d&border_color=2c2c2e&border_radius=16" alt="Top Languages" />
 </p>
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=SRIRAM1326&bg_color=1c1c1e&color=98989d&line=0a84ff&point=64d2ff&area=true&area_color=0a84ff&border_color=2c2c2e&radius=16" alt="Contribution Graph" />
-</p>
-
 ---
 
 <div align="center">
