@@ -1,155 +1,83 @@
 <div align="center">
 
-<img src="./banner.svg" alt="Sriram M — Backend & Algorithmic Trading Developer" width="100%">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,50:18181b,100:6366f1&height=175&section=header&text=Sriram%20M&fontSize=46&fontColor=fafafa&fontAlignY=38&animation=fadeIn" alt="Sriram M Banner" />
 
-<br>
+<a href="https://sriramio.vercel.app/">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Python+Backend+%26+Algorithmic+Trading+Developer;FastAPI+%C2%B7+WebSockets+%C2%B7+Sub-100ms+Trading+Systems;Crypto+Ops+%C2%B7+Broker+APIs+%C2%B7+Risk+Management;Full-Stack+Next.js+%26+Multi-Model+RAG+AI" alt="Typing SVG" />
+</a>
 
-<a href="https://sriramio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-sriramio.vercel.app-B08D57?style=flat-square&labelColor=1E3A2F&logo=vercel&logoColor=F7F5F0" alt="Portfolio"></a>
-<a href="https://linkedin.com/in/sriramio"><img src="https://img.shields.io/badge/LinkedIn-sriramio-B08D57?style=flat-square&labelColor=1E3A2F&logo=linkedin&logoColor=F7F5F0" alt="LinkedIn"></a>
-<img src="https://img.shields.io/badge/Based%20in-Chennai%2C%20India-B08D57?style=flat-square&labelColor=1E3A2F" alt="Location">
-<img src="https://img.shields.io/badge/Status-Open%20to%20Opportunities-5B1F24?style=flat-square&labelColor=1E3A2F" alt="Status">
+<br />
 
-</div>
-
-<br>
-
-<img src="./title-profile.svg" alt="The Profile" width="100%">
-
-<br>
-
-<div align="center">
-
-*Real-time trading systems, scalable backends and AI products.*
-
-</div>
-
-<br>
-
-I am a backend and algorithmic trading developer based in Chennai. My work centres on Python services, broker API integrations and the infrastructure that keeps live market systems dependable, from order execution on NIFTY and SENSEX derivatives to the dashboards that make those systems legible.
-
-I also build full-stack applications and applied AI products, and I care as much about clean system design and clear documentation as I do about the code itself.
-
-<br>
-
-<img src="./title-toolkit.svg" alt="The Toolkit" width="100%">
-
-<br>
-
-<div align="center">
-
-**Languages & Frameworks**
-
-<br>
-
-<img src="https://img.shields.io/badge/Python-1E3A2F?style=flat-square&logo=python&logoColor=F7F5F0" alt="Python">
-<img src="https://img.shields.io/badge/FastAPI-1E3A2F?style=flat-square&logo=fastapi&logoColor=F7F5F0" alt="FastAPI">
-<img src="https://img.shields.io/badge/Flask-1E3A2F?style=flat-square&logo=flask&logoColor=F7F5F0" alt="Flask">
-<img src="https://img.shields.io/badge/Next.js-1E3A2F?style=flat-square&logo=nextdotjs&logoColor=F7F5F0" alt="Next.js">
-<img src="https://img.shields.io/badge/SQLite-1E3A2F?style=flat-square&logo=sqlite&logoColor=F7F5F0" alt="SQLite">
-
-<br><br>
-
-**Markets & Integrations**
-
-<br>
-
-<img src="https://img.shields.io/badge/DhanHQ-5B1F24?style=flat-square" alt="DhanHQ">
-<img src="https://img.shields.io/badge/Flattrade-5B1F24?style=flat-square" alt="Flattrade">
-<img src="https://img.shields.io/badge/NIFTY%20%26%20SENSEX%20Derivatives-5B1F24?style=flat-square" alt="NIFTY and SENSEX Derivatives">
-
-<br><br>
-
-**Disciplines**
-
-<br>
-
-<img src="https://img.shields.io/badge/Algorithmic%20Trading-B08D57?style=flat-square" alt="Algorithmic Trading">
-<img src="https://img.shields.io/badge/Real--Time%20Systems-B08D57?style=flat-square" alt="Real-Time Systems">
-<img src="https://img.shields.io/badge/RAG%20%26%20Voice%20AI-B08D57?style=flat-square" alt="RAG and Voice AI">
-<img src="https://img.shields.io/badge/System%20Design-B08D57?style=flat-square" alt="System Design">
-<img src="https://img.shields.io/badge/B2B%20ERP-B08D57?style=flat-square" alt="B2B ERP">
+<p align="center">
+  <a href="https://sriramio.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-09090B?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/sriramio" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:sriram1326.io@gmail.com">
+    <img src="https://img.shields.io/badge/Email-6366F1?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
 
 </div>
 
-<br>
+---
 
-<img src="./title-works.svg" alt="Selected Works" width="100%">
+### ⚡ About Me
 
-<br>
+I build systems that need to be **fast, reliable, and capable of handling real-time data**.
 
-| Work | Description | Stack |
+- 🔭 **Currently** — Algorithmic Trading Developer at **UVFarms**, engineering automated derivatives infrastructure for **NIFTY & SENSEX**
+- 🪙 **FinTech & Crypto** — Built automated crypto treasury & execution platforms (**CoinSwitch**, **TRON TRC-20**), broker integrations (**DhanHQ**, **Flattrade**), and real-time risk engines
+- 🧠 **Full-Stack & AI** — Architecting multi-portal **FastAPI + Next.js** ERP systems and high-availability **multi-model RAG + Voice AI** platforms
+- 🎯 **Open to** — Backend Engineering, FinTech, Algorithmic Trading, and Real-Time Distributed Systems
+
+---
+
+### 🚀 Featured Systems
+
+| Project | Domain | Key Highlights |
 | :--- | :--- | :--- |
-| **Derivatives Trading Systems** | Automated NIFTY and SENSEX derivatives trading systems built on live broker APIs, with attention to execution reliability. | Python, DhanHQ, Flattrade |
-| **FinSight** | A financial analysis and DCF valuation platform for listed companies, scoped into a focused first release. | Python, FastAPI, Next.js |
-| **CoinSwitch Trading Data Platform** | An API data collector paired with a dashboard for exploring collected trading data. | FastAPI, SQLite, Next.js |
-| **NSE Signal Screener** | A stock screener for NSE-listed equities, extending the same trading-platform foundation. | Python |
-| **RAG & Voice AI** | Retrieval-augmented and voice-driven AI applications. | Python |
-| **B2B ERP** | Business application work covering core ERP workflows. | Full-stack |
+| **CoinSwitch Ops Dashboard** | Crypto & Treasury | CoinSwitch & TRON (TRC-20) APIs, automated USDT/INR execution bot (live/paper), TOTP 2FA, RBAC & isolated FastAPI OpenVPN 3 microservice on Docker/Coolify. |
+| **MinnalApp** | Options Terminal | Real-time scalping terminal using **Flask, WebSockets & SSE** streaming **100+ concurrent tick feeds** at sub-second latency (~99.9% uptime) with Auto SL/TP. |
+| **SUPER-SAR** | Derivatives Engine | Multi-threaded BSE index options engine achieving **sub-100ms execution**, ZeroMQ + FlatTrade API, ATM strike selection & emergency kill-switch. |
+| **NanoProfits AI** | Nano-Scalping | Multi-threaded **sub-100ms** engine with PostgreSQL tick logging, VWAP/SuperTrend/ATR strategies, dual-layer JWT recovery & live health telemetry. |
+| **B2B ERP & Loyalty** | Enterprise SaaS | Centralized **FastAPI + PostgreSQL + RBAC** backend powering Admin Web, GPS-geofenced Sales Rep PWA & Buyer PWA in **Next.js & React**. |
+| **Thedal** | RAG & Voice AI | Embeddable website-aware RAG chatbot (**FastAPI, LangChain, FAISS**) with multi-model LLM fallback (Llama 3.1 70B, Nemotron 70B, Qwen 2.5 72B, Llama 8B). |
+| **Python Utility Suite** | Open-Source CLI | **60 modular CLI apps** with unified launcher (`run.py`), PBKDF2/Fernet encryption, Pytest suite & GitHub Actions CI/CD across Python 3.10–3.14. |
 
-<div align="right">
+---
 
-<sub>Further detail and case studies live on the <a href="https://sriramio.vercel.app/">portfolio</a>.</sub>
-
-</div>
-
-<br>
-
-<img src="./title-chronicle.svg" alt="The Chronicle" width="100%">
-
-<br>
-
-<table>
-  <tr>
-    <td width="22%" valign="top"><b>Dec 2024 – Present</b></td>
-    <td valign="top">
-      <b>Algorithmic Trading Developer & Full-Stack Engineer</b><br>
-      UVFarms, Remote<br>
-      <sub>Designing and operating NIFTY and SENSEX derivatives trading systems on DhanHQ and Flattrade, alongside RAG, Voice AI and B2B ERP projects.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="22%" valign="top"><b>2021 – 2023</b></td>
-    <td valign="top">
-      <b>B.Com, Information Systems Management</b><br>
-      SRM Institute of Science and Technology
-    </td>
-  </tr>
-</table>
-
-<br>
-
-<img src="./title-activity.svg" alt="Activity" width="100%">
-
-<br>
+### 🛠️ Tech Stack
 
 <div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=SRIRAM1326&show_icons=true&hide_border=false&border_radius=0&bg_color=F7F5F0&title_color=1E3A2F&text_color=1A1A18&icon_color=B08D57&border_color=B08D57&custom_title=Contributions" alt="GitHub stats">
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SRIRAM1326&layout=compact&hide_border=false&border_radius=0&bg_color=F7F5F0&title_color=1E3A2F&text_color=1A1A18&border_color=B08D57&custom_title=Languages" alt="Top languages">
-
-<br>
-
-<img src="https://streak-stats.demolab.com?user=SRIRAM1326&hide_border=false&border_radius=0&background=F7F5F0&border=B08D57&stroke=B08D57&ring=B08D57&fire=5B1F24&currStreakNum=1A1A18&sideNums=1A1A18&currStreakLabel=1E3A2F&sideLabels=1E3A2F&dates=6B6B63" alt="Contribution streak">
-
+  <img src="https://skillicons.dev/icons?i=python,fastapi,flask,nextjs,react,vite,tailwind,postgres,sqlite,docker,linux,githubactions,git,vscode&theme=dark" alt="Tech Stack" />
 </div>
 
-<br>
+<br />
 
-<img src="./title-contact.svg" alt="Correspondence" width="100%">
+- **Backend & Real-Time:** `Python` `FastAPI` `Flask` `WebSockets` `SSE` `ZeroMQ` `REST APIs` `Multi-Threading` `SQLAlchemy` `JWT` `RBAC` `TOTP 2FA`
+- **FinTech & Quant:** `Algorithmic Trading` `DhanHQ API` `Flattrade API` `CoinSwitch API` `TRON (TRC-20)` `Pandas` `NumPy` `Backtesting`
+- **AI, Full-Stack & DevOps:** `LangChain` `RAG` `FAISS` `HuggingFace` `Voice AI` `Next.js` `React` `PostgreSQL` `SQLite` `Docker` `Coolify` `Ubuntu` `Pytest`
 
-<br>
+---
+
+### 📊 GitHub Stats
 
 <div align="center">
-
-I am open to conversations about backend engineering, trading systems and applied AI.
-
-<br>
-
-<a href="https://sriramio.vercel.app/"><img src="https://img.shields.io/badge/Visit%20the%20Portfolio-1E3A2F?style=for-the-badge&logoColor=F7F5F0" alt="Visit the Portfolio"></a>
-<a href="https://linkedin.com/in/sriramio"><img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-B08D57?style=for-the-badge&logo=linkedin&logoColor=1E3A2F" alt="Connect on LinkedIn"></a>
-
+  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&bg_color=0d1117&title_color=fafafa&text_color=a1a1aa&icon_color=38bdf8&border_radius=10" alt="GitHub Stats" />
+  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true&bg_color=0d1117&title_color=fafafa&text_color=a1a1aa&border_radius=10" alt="Top Languages" />
 </div>
 
-<br>
+<br />
 
-<img src="./footer.svg" alt="Built with patience. Shipped with precision." width="100%">
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&hide_border=true&background=0d1117&stroke=27272a&ring=6366f1&fire=38bdf8&currStreakNum=fafafa&sideNums=fafafa&currStreakLabel=38bdf8&sideLabels=a1a1aa&dates=71717a&border_radius=10" alt="GitHub Streak" />
+</div>
+
+---
+
+<div align="center">
+  <sub>📍 Chennai, India • B.Com ISM (SRMIST) • Building high-performance backend & trading systems</sub>
+</div>
