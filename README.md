@@ -65,18 +65,18 @@ I build systems that need to be **fast, reliable, and capable of handling real-t
 
 ### 📊 GitHub Stats
 
-<div align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&bg_color=0d1117&title_color=fafafa&text_color=a1a1aa&icon_color=38bdf8&border_radius=10" alt="GitHub Stats" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true&bg_color=0d1117&title_color=fafafa&text_color=a1a1aa&border_radius=10" alt="Top Languages" />
-</div>
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=SRIRAM1326&show_icons=true&hide_border=true&bg_color=0d1117&title_color=fafafa&text_color=a1a1aa&icon_color=38bdf8&border_radius=10" alt="GitHub Stats" />
+  <img width="49%" src="https://streak-stats.demolab.com?user=SRIRAM1326&hide_border=true&background=0d1117&stroke=27272a&ring=6366f1&fire=38bdf8&currStreakNum=fafafa&sideNums=fafafa&currStreakLabel=38bdf8&sideLabels=a1a1aa&dates=71717a&border_radius=10" alt="GitHub Streak" />
+</p>
 
-<br />
+<p align="center">
+  <img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SRIRAM1326&layout=compact&langs_count=8&card_width=495&hide_border=true&bg_color=0d1117&title_color=fafafa&text_color=a1a1aa&border_radius=10" alt="Top Languages" />
+</p>
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&hide_border=true&background=0d1117&stroke=27272a&ring=6366f1&fire=38bdf8&currStreakNum=fafafa&sideNums=fafafa&currStreakLabel=38bdf8&sideLabels=a1a1aa&dates=71717a&border_radius=10" alt="GitHub Streak" />
-</div>
-
----
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=SRIRAM1326&bg_color=0d1117&color=a1a1aa&line=6366f1&point=38bdf8&area=true&area_color=6366f1&hide_border=true" alt="Contribution Graph" />
+</p>
 
 <div align="center">
   <sub>📍 Chennai, India • B.Com ISM (SRMIST) • Building high-performance backend & trading systems</sub>
